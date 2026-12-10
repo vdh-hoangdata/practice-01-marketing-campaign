@@ -1,0 +1,22 @@
+# Power BI Project (PBIP) — không đẩy lên GitHub vì đã đóng gói thành BSC_Marketing_Campaign.pbix
+*.pbip
+BSC_Marketing_Campaign.Report/
+BSC_Marketing_Campaign.SemanticModel/
+**/.pbi/
+
+# Office temp/lock files
+~$*.xlsx
+~$*.docx
+
+# Python & Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+extracted_data/
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
